@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mem"
+  short_description: "Single-project MEMORY.md (explicit /mem write, on-demand read)"
