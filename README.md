@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Skills-24-2563eb?style=flat-square" alt="Skills: 24" />
+  <img src="https://img.shields.io/badge/Skills-25-2563eb?style=flat-square" alt="Skills: 25" />
   <img src="https://img.shields.io/badge/Categories-7-10b981?style=flat-square" alt="Categories: 7" />
   <img src="https://img.shields.io/badge/Clients-Antigravity%20%7C%20Claude%20%7C%20Codex-8b5cf6?style=flat-square" alt="Clients" />
   <img src="https://img.shields.io/badge/Docs-%E4%B8%AD%E6%96%87%20%2F%20English-f59e0b?style=flat-square" alt="Bilingual Docs" />
@@ -28,7 +28,7 @@
 
 ## 📖 简介
 
-本仓库收录并整理了我日常在 **Antigravity / T3 Code、AGY CLI、Claude Code、Codex CLI 与 `.agents`** 中高频使用的 **24 个全局 Skill**，按照实际使用场景划分为 **7 大功能域**，方便跨设备同步、快速检索与按需复用。
+本仓库收录并整理了我日常在 **Antigravity / T3 Code、AGY CLI、Claude Code、Codex CLI 与 `.agents`** 中高频使用的 **25 个全局 Skill**，按照实际使用场景划分为 **7 大功能域**，方便跨设备同步、快速检索与按需复用。
 
 > 💡 说明：本仓库仅收录实际使用中的第三方与自研 Skill，不包含宿主工具自带的内置 Skill，也已清理嵌套 `.git` 与超大宣传视频素材以保持仓库轻量。
 
@@ -44,7 +44,7 @@
 | 🛠️ **工程规范与质量治理** | [`skills/engineering-quality/`](skills/engineering-quality/) | 6 | 完整交付契约、PR/发布门禁/范围审查/安全审查、Orca Worktree 协同 |
 | 🛡️ **安全研究与代码审计** | [`skills/security-audit/`](skills/security-audit/) | 1 | SRC 漏洞挖掘与大型开源项目白盒 0day 源码审计 |
 | 🤖 **桌面与系统自动化** | [`skills/automation/`](skills/automation/) | 1 | 基于 Enhanced Windows-MCP 的零锁死 Windows 桌面自动化 |
-| ⚙️ **系统管理与上下文流转** | [`skills/system-workflow/`](skills/system-workflow/) | 3 | 上下文压缩锚点保护、跨会话交接文档、0-Token 本地 Skill 看板 |
+| ⚙️ **系统管理与上下文流转** | [`skills/system-workflow/`](skills/system-workflow/) | 4 | 上下文压缩锚点保护、跨会话交接文档、0-Token 本地 Skill 看板、工作区产物标记清理 |
 
 ---
 
@@ -117,6 +117,7 @@
 | :--- | :--- | :--- |
 | **context-anchor** | [`SKILL.md`](skills/system-workflow/context-anchor/SKILL.md) | 主动检视、筛选、合并与裁剪关键上下文锚点，确保核心决策、约束与状态在上下文压缩后不丢失 |
 | **handoff** | [`SKILL.md`](skills/system-workflow/handoff/SKILL.md) | 将当前会话压缩提炼为结构化交接文档并写入系统临时目录，供新会话或另一位 Agent 无缝接力 |
+| **mark** | [`SKILL.md`](skills/system-workflow/mark/SKILL.md) | 极简工作区产物标记与清理（`/mark`、`/mark clear`）：自动在文件夹折叠清单与反向用户白名单间平衡，省 Token 低内存，无 `MARK.md` 时先列候选目录询问确认 |
 | **skill-catalog** | [`SKILL.md`](skills/system-workflow/skill-catalog/SKILL.md) | 纯本地 0-Token 全局 Skill 扫描与分类管理器，支持 `sk` 终端秒搜与本地 Web 看板（`127.0.0.1:47891`） |
 
 ---
@@ -156,9 +157,10 @@ SKILL/
     │   └── clown-src/
     ├── automation/                        # 🤖 桌面与系统自动化 (1)
     │   └── windows-computer-use/
-    └── system-workflow/                   # ⚙️ 系统管理与上下文流转 (3)
+    └── system-workflow/                   # ⚙️ 系统管理与上下文流转 (4)
         ├── context-anchor/
         ├── handoff/
+        ├── mark/
         └── skill-catalog/
 ```
 
@@ -178,7 +180,7 @@ node scripts/install.mjs --list
 # 安装指定 Skill 到多个客户端
 node scripts/install.mjs mem skill-catalog handoff --target antigravity,claude,codex,agents
 
-# 一键安装全部 24 个 Skill 到 .agents 目录
+# 一键安装全部 25 个 Skill 到 .agents 目录
 node scripts/install.mjs --all --target agents
 ```
 
@@ -218,7 +220,7 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 
 ## Overview
 
-**SKILL** is a curated, functionally categorized collection of **24 active AI Agent Skills** used across **Antigravity / T3 Code, AGY CLI, Claude Code, Codex CLI, and `.agents`**. Each skill is self-contained inside `skills/<category>/<skill-name>/` with its own `SKILL.md` and supporting assets.
+**SKILL** is a curated, functionally categorized collection of **25 active AI Agent Skills** used across **Antigravity / T3 Code, AGY CLI, Claude Code, Codex CLI, and `.agents`**. Each skill is self-contained inside `skills/<category>/<skill-name>/` with its own `SKILL.md` and supporting assets.
 
 ### Category Overview
 
@@ -230,7 +232,7 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 | 🛠️ **Engineering & Quality** | [`skills/engineering-quality/`](skills/engineering-quality/) | 6 | Full-delivery execution contract, PR/release/scope/security gates, Orca CLI |
 | 🛡️ **Security & Code Audit** | [`skills/security-audit/`](skills/security-audit/) | 1 | SRC vulnerability research & white-box 0day source auditing |
 | 🤖 **Desktop Automation** | [`skills/automation/`](skills/automation/) | 1 | Zero-lockout Windows GUI automation via Enhanced Windows-MCP v3.1 |
-| ⚙️ **System & Workflow** | [`skills/system-workflow/`](skills/system-workflow/) | 3 | Context compression anchoring, cross-session handoff, 0-token local skill catalog |
+| ⚙️ **System & Workflow** | [`skills/system-workflow/`](skills/system-workflow/) | 4 | Context compression anchoring, cross-session handoff, 0-token local skill catalog, workspace artifact tracking & cleanup |
 
 ---
 
@@ -272,6 +274,7 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 #### ⚙️ System & Workflow (`skills/system-workflow/`)
 - **[`context-anchor`](skills/system-workflow/context-anchor/SKILL.md)** — Actively inspects, curates, consolidates, and prunes critical context anchors so decisions and constraints survive context compression.
 - **[`handoff`](skills/system-workflow/handoff/SKILL.md)** — Compacts the current conversation into a timestamped handoff brief stored in the OS temp directory for seamless continuation by another agent.
+- **[`mark`](skills/system-workflow/mark/SKILL.md)** — Ultra-lightweight `MARK.md` workspace tracker & cleaner (`/mark`, `/mark clear`): balances collapsed generated folders with inverted user whitelisting to save tokens and memory, listing candidates for confirmation when no `MARK.md` exists yet.
 - **[`skill-catalog`](skills/system-workflow/skill-catalog/SKILL.md)** — Zero-token local skill scanner and manager with instant CLI search (`sk`) and a local Web dashboard (`127.0.0.1:47891`).
 
 ---
@@ -288,7 +291,7 @@ node scripts/install.mjs --list
 # Install specific skills to one or more targets
 node scripts/install.mjs mem skill-catalog handoff --target antigravity,claude,codex,agents
 
-# Install all 24 skills to ~/.agents/skills
+# Install all 25 skills to ~/.agents/skills
 node scripts/install.mjs --all --target agents
 ```
 
