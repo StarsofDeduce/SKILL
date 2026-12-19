@@ -1,0 +1,3 @@
+interface:
+  display_name: "Mark"
+  short_description: "Token-light MARK.md tracker & cleaner (/mark, /mark clear)"
