@@ -1,0 +1,8 @@
+# Optional image-processing tools. Verified together on CPython 3.12 / Windows.
+# Blender and Unreal scripts run in their corresponding editors.
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+OpenEXR==3.5.5
+opencolorio==2.6.0
+Pillow==13.0.0
+psd-tools==1.28.0

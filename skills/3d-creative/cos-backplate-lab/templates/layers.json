@@ -1,0 +1,26 @@
+{
+  "layers": [
+    {
+      "name": "01 净底",
+      "file": "clean.png"
+    },
+    {
+      "name": "02 接触影",
+      "file": null
+    },
+    {
+      "name": "03 人像位置",
+      "file": null
+    },
+    {
+      "name": "04 前景",
+      "file": "front.png"
+    },
+    {
+      "name": "05 整幅对照",
+      "file": "full.png",
+      "visible": false
+    }
+  ],
+  "reference_layer": "05 整幅对照"
+}

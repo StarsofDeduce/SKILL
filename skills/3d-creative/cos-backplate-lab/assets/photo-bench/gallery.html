@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>观景册 · 实拍基准库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eef4eb;background:#101b20;font:15px/1.7 system-ui,"Microsoft Yahei",sans-serif}
+main{width:min(1440px,91vw);margin:40px auto}header{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;padding:30px 0}
+small,.muted{color:#aac1c5}b,.tag,a{color:#f0c78a}.tag{font:12px ui-monospace,monospace;letter-spacing:.14em}
+h1,h2,p,figure{margin:0}h1{font:normal clamp(30px,4vw,56px)/1.45 SimSun,serif;letter-spacing:.05em}
+h2{font:normal 23px/1.65 SimSun,serif}nav{display:flex;gap:9px;flex-wrap:wrap;align-items:center;border-block:1px solid #355057;padding:15px 0;margin:10px 0 24px}
+button,input,select{background:#17292f;color:#ebf1eb;font:inherit;padding:.5em 1em;border:1px solid #37535b;border-radius:5px;max-width:100%}
+input{width:240px}button{cursor:pointer}button:hover,button[aria-pressed=true]{border-color:#eac17e;background:#313638;color:#ffdc98}
+#count{margin-left:auto;color:#c2d5d8}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:24px}
+article{overflow:hidden;background:#17262b;border:1px solid #2e464c;border-radius:8px;display:flex;flex-direction:column}
+.pic{display:block;width:100%;padding:0;background:#0c161a;border:0;border-radius:0}.pic img{aspect-ratio:1.6;object-fit:contain;display:block;width:100%}
+.body{padding:18px 20px;display:flex;flex-direction:column;gap:7px;flex:1}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer{margin-top:26px;border-top:1px solid #355057;padding-top:20px}
+dialog{padding:14px;width:min(95vw,1300px);border:1px solid #385760;border-radius:8px;background:#101b20;color:inherit}
+dialog::backdrop{background:#02090de6}dialog img{max-height:74vh;display:block;width:100%;object-fit:contain;margin:10px 0}
+@media(max-width:730px){main{margin:16px auto}header{grid-template-columns:1fr;gap:8px;padding:14px 0}nav{gap:6px}input{width:100%}.grid{gap:12px}button{padding:6px 10px}}
+</style></head><body>
+<main><header><div><span class="tag">COS BACKPLATE LAB　 /　 FIELD STUDIES</span><h1>观景册 · 实拍基准库</h1></div>
+<p class="muted">先找光线、空间或材质条件相近的镜头，再对照局部。12 张来自单幅实拍，16 张由摄影全景转为透视视图。亮度分位数只描述本页样张的明暗分布，不能据此给作品打分。</p></header>
+<nav aria-label="筛选基准"><input type="search" id="query" placeholder="查找雪地、锈迹、木材、雨夜…" aria-label="按场景查找">
+<div id="facet" class="row"></div><select id="kind" aria-label="来源"><option value="">所有来源</option><option value="backplate">单幅照片</option><option value="panorama">实拍全景取景</option></select><output id="count"></output></nav>
+<section class="grid" id="cards"></section><footer class="muted">
+缩略图按完整画幅展示，点图查看。P05、P50、P95 为 8 位显示亮度分位。拍摄时刻、色调映射与画幅不同，避免数值硬匹配。
+<a href="https://polyhaven.com/license" rel="noreferrer" target="_blank">Poly Haven · CC0</a>　<a href="index.json" target="_blank">来源、参数与校验值</a>
+</footer></main>
+<dialog id="large"><div class="row"><h2 id="title"></h2><button id="close">关闭　×</button></div><img id="full" alt=""><p id="cue"></p></dialog>
+<script id="db" type="application/json">{
+  "schema": "photo-bench-1",
+  "publisher": "Poly Haven",
+  "license": "https://polyhaven.com/license",
+  "capture": "https://blog.polyhaven.com/how-to-create-high-quality-hdri/",
+  "photos": [
+    {
+      "id": "PH01",
+      "title": "冰湖晨曦",
+      "axes": [
+        "light",
+        "depth"
+      ],
+      "tags": [
+        "雪地",
+        "冬季",
+        "晨光",
+        "天际线"
+      ],
+      "observe": "检查背光积雪如何保留脚印层次，地平线冷暖过渡是否连续。",
+      "file": "PH01.jpg",
+      "sha256": "84e588d3883093b88ef1bffb7aae76a5adbb0844b7e3d219c2d975ebd2a669d8",
+      "size": [
+        512,
+        320
+      ],
+      "luma8": [
+        104,
+        145,
+        197
+      ],
+      "author": [
+        "Sergej Majboroda"
+      ],
+      "source": "https://polyhaven.com/a/winter_lake_01",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/winter_lake_01_2k.hdr",
+      "original_sha256": "f6f43bfea8102c7ad02be724155b3daf704c8014a176d95484cb400f2b687a20",
+      "method": {
+        "type": "panorama",
+        "yaw": 22.0,
+        "pitch": -9.0,
+        "ev": 0.8,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH02",
+      "title": "林间雪径",
+      "axes": [
+        "surface",
+        "light"
+      ],
+      "tags": [
+        "林地",
+        "冬季",
+        "积雪",
+        "树影"
+      ],
+      "observe": "比较树根的埋深、压雪边界和阴影中的蓝色反光。",
+      "file": "PH02.jpg",
+      "sha256": "1249cfc5a2144f469c33239c495ee5f9c993bdf41c1700ade9929c7020ec2ee3",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        70,
+        164,
+        201
+      ],
+      "author": [
+        "Oliksiy Yakovlyev"
+      ],
+      "source": "https://polyhaven.com/a/snowy_forest_path_01",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/snowy_forest_path_01_4k.hdr",
+      "original_sha256": "56e7735e00107c2301831fa33885d10edf96c956eaabb3401317e874f70f4b03",
+      "method": {
+        "type": "panorama",
+        "yaw": 24.0,
+        "pitch": -9.0,
+        "ev": 0.75,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH03",
+      "title": "临池亭廊",
+      "axes": [
+        "light",
+        "depth",
+        "surface"
+      ],
+      "tags": [
+        "古建",
+        "中式",
+        "园林",
+        "木作",
+        "池塘"
+      ],
+      "observe": "看檐下木构与直射日光下的明度差，倒影在水面哪里中断。",
+      "file": "PH03.jpg",
+      "sha256": "2f70825703bc8f438eb3c64d3aa250bc1407053ce396f405f71c31b3baebb17b",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        55,
+        92,
+        232
+      ],
+      "author": [
+        "Andreas Mischok"
+      ],
+      "source": "https://polyhaven.com/a/chinese_garden",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/chinese_garden_4k.hdr",
+      "original_sha256": "a3dfc080c4594c4e18b99b269b44aeff2ed41064414e0f55096e65baea6a5741",
+      "method": {
+        "type": "panorama",
+        "yaw": 59.0,
+        "pitch": 2.0,
+        "ev": -0.4,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH04",
+      "title": "秋林落叶",
+      "axes": [
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "秋季",
+        "森林",
+        "落叶",
+        "岩石"
+      ],
+      "observe": "观察落叶沿坡脚、树根和凹槽聚集，叶片朝向与颜色不能完全一致。",
+      "file": "PH04.jpg",
+      "sha256": "68098e38241eff26b1e9a909457422805a4c9cd7d3df48ee9dba2ec1505dca8f",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        73,
+        125,
+        182
+      ],
+      "author": [
+        "Andreas Mischok"
+      ],
+      "source": "https://polyhaven.com/a/autumn_forest_01",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/autumn_forest_01_4k.hdr",
+      "original_sha256": "c8c1a84311331cf2b4222806690296a664b2204b7d1c0bda98afeaac7bc89016",
+      "method": {
+        "type": "panorama",
+        "yaw": 22.0,
+        "pitch": -18.0,
+        "ev": 0.0,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH05",
+      "title": "林涧湿石",
+      "axes": [
+        "surface",
+        "light",
+        "depth"
+      ],
+      "tags": [
+        "溪流",
+        "水面",
+        "瀑布",
+        "山石",
+        "苔藓"
+      ],
+      "observe": "比较湿石高光、背阴苔藓和破碎水面，留意树冠投下的光斑。",
+      "file": "PH05.jpg",
+      "sha256": "6e0a37fe75515c2ab1d9f5bec9248099be8c80763258ba6464696d99b655e2f4",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        55,
+        107,
+        191
+      ],
+      "author": [
+        "Andreas Mischok"
+      ],
+      "source": "https://polyhaven.com/a/monbachtal_riverbank",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/monbachtal_riverbank_4k.hdr",
+      "original_sha256": "174b34e0884101302f2b2937cdea092e56cc69bed02dc3325ae4b898069eb82c",
+      "method": {
+        "type": "panorama",
+        "yaw": 10.0,
+        "pitch": -12.0,
+        "ev": -0.5,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH06",
+      "title": "破晓山谷",
+      "axes": [
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "黎明",
+        "峡谷",
+        "远山",
+        "天光"
+      ],
+      "observe": "对照逆光山脊的明暗分层，远处轮廓随距离逐步失去反差。",
+      "file": "PH06.jpg",
+      "sha256": "3417ef9a24a2009fcba94b63aebb96098a260b2734fa91341727b64b1e45fd19",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        38,
+        81,
+        234
+      ],
+      "author": [
+        "Greg Zaal"
+      ],
+      "source": "https://polyhaven.com/a/kiara_1_dawn",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kiara_1_dawn_4k.hdr",
+      "original_sha256": "61f024d80f21bc9800bfdd5bf5d4034bc36d7a10494da73185edc40e1b81dc8b",
+      "method": {
+        "type": "panorama",
+        "yaw": 32.0,
+        "pitch": -2.0,
+        "ev": 0.0,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH07",
+      "title": "钢材库房",
+      "axes": [
+        "surface",
+        "light",
+        "depth"
+      ],
+      "tags": [
+        "厂房",
+        "仓储",
+        "金属",
+        "货架"
+      ],
+      "observe": "检查重复构件的尺度、堆叠接触、粗糙钢材对天窗的反应。",
+      "file": "PH07.jpg",
+      "sha256": "91130fdc576f89772ce9e558263a895cd9e84ea5d2e92f86231023f4a734e04a",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        57,
+        127,
+        198
+      ],
+      "author": [
+        "Philip Modin"
+      ],
+      "source": "https://polyhaven.com/a/industrial_pipe_and_valve_01",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/industrial_pipe_and_valve_01_4k.hdr",
+      "original_sha256": "53aeb8ec54818e6d43447d9dcda4676555b182bb7e5a4f555fc3f066fd0d6d41",
+      "method": {
+        "type": "panorama",
+        "yaw": 54.0,
+        "pitch": -5.0,
+        "ev": 0.0,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH08",
+      "title": "旧厂食堂",
+      "axes": [
+        "surface",
+        "light"
+      ],
+      "tags": [
+        "室内",
+        "工业",
+        "窗光",
+        "混凝土",
+        "剥落"
+      ],
+      "observe": "看窗下地面反射的方向和墙皮脱落边界，细节随光线变化。",
+      "file": "PH08.jpg",
+      "sha256": "446d5a3dab27a6f7f11073140d5b4d7f04f914132d99035bdbe06d1731eff25b",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        38,
+        124,
+        214
+      ],
+      "author": [
+        "Sergej Majboroda"
+      ],
+      "source": "https://polyhaven.com/a/abandoned_factory_canteen_01",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/abandoned_factory_canteen_01_4k.hdr",
+      "original_sha256": "ec0206974b246888340e4d29ff66758b5e5947555eea2e1774b1f7267da4b636",
+      "method": {
+        "type": "panorama",
+        "yaw": 74.0,
+        "pitch": -8.0,
+        "ev": -0.25,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH09",
+      "title": "木屋日光",
+      "axes": [
+        "light",
+        "surface"
+      ],
+      "tags": [
+        "木材",
+        "室内",
+        "家具",
+        "窗光"
+      ],
+      "observe": "对照木板纹理方向、软垫接触阴影和窗边的高光衰减。",
+      "file": "PH09.jpg",
+      "sha256": "2e361b817ac376107eea1e0e5a5812c3b91fbc7950d7bb65684bd9b591096d60",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        39,
+        117,
+        225
+      ],
+      "author": [
+        "Greg Zaal"
+      ],
+      "source": "https://polyhaven.com/a/wooden_lounge",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/wooden_lounge_4k.hdr",
+      "original_sha256": "52e7b08db95fa04ba4226d7b6897103a7d2897283c46fd0a3fd62c5c76ae6d6a",
+      "method": {
+        "type": "panorama",
+        "yaw": 26.0,
+        "pitch": -7.0,
+        "ev": -0.2,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH10",
+      "title": "夜间站台",
+      "axes": [
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "夜景",
+        "铁路",
+        "站台",
+        "顶灯",
+        "金属"
+      ],
+      "observe": "检查轨道与棚架消失点、灯带下地面受光和远处亮点的尺度。",
+      "file": "PH10.jpg",
+      "sha256": "c01009645ab19ae852cab19d5191faae8113a6c4e4f1f71a1113f600f02f6030",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        47,
+        131,
+        201
+      ],
+      "author": [
+        "Greg Zaal"
+      ],
+      "source": "https://polyhaven.com/a/dresden_station_night",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/dresden_station_night_4k.hdr",
+      "original_sha256": "c44f204816d8e51701216be11ba911b2e451094fadde4565c6fedfac8c5e6eeb",
+      "method": {
+        "type": "panorama",
+        "yaw": -77.0,
+        "pitch": -3.0,
+        "ev": 0.0,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH11",
+      "title": "石巷墙脚",
+      "axes": [
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "石墙",
+        "铺装",
+        "巷道",
+        "风化"
+      ],
+      "observe": "核对砌块厚度、墙脚潮痕、灰缝及透视缩短。",
+      "file": "PH11.jpg",
+      "sha256": "b962446895ba81940c0ba804e1b5946a7c6ba7990617344104627aeccec17b69",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        70,
+        120,
+        186
+      ],
+      "author": [
+        "Andreas Mischok"
+      ],
+      "source": "https://polyhaven.com/a/stone_alley_02",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/stone_alley_02_4k.hdr",
+      "original_sha256": "60615ed805de75be954e779b50e4056b0e0d559d9f669959393242e0d840d86d",
+      "method": {
+        "type": "panorama",
+        "yaw": 54.0,
+        "pitch": -10.0,
+        "ev": -0.2,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH12",
+      "title": "旧室侧窗",
+      "axes": [
+        "light",
+        "surface"
+      ],
+      "tags": [
+        "室内",
+        "侧窗",
+        "木地板",
+        "灰墙"
+      ],
+      "observe": "比较踢脚线附近的遮光与磨损，窗洞层次和墙面返光。",
+      "file": "PH12.jpg",
+      "sha256": "56badee6377ca404d2af0a63a137da951e2b80ea1f9021247136fa2f306789a5",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        70,
+        120,
+        214
+      ],
+      "author": [
+        "Sergej Majboroda"
+      ],
+      "source": "https://polyhaven.com/a/old_room",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/old_room_4k.hdr",
+      "original_sha256": "ea877325760a7a96d98669654850d1dc5289e5dd386672d76aad8744ad893ee1",
+      "method": {
+        "type": "panorama",
+        "yaw": -64.0,
+        "pitch": -7.0,
+        "ev": -0.1,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH13",
+      "title": "路灯石街",
+      "axes": [
+        "light",
+        "depth",
+        "surface"
+      ],
+      "tags": [
+        "夜景",
+        "街巷",
+        "暖灯",
+        "路面"
+      ],
+      "observe": "看光池大小、车漆反光与石砖的粗糙起伏，暗部不要求全部提亮。",
+      "file": "PH13.jpg",
+      "sha256": "afb8697951d9da912d031405d24826cd307e2b583c96ce5e003a1acb52693752",
+      "size": [
+        1280,
+        855
+      ],
+      "luma8": [
+        5,
+        44,
+        83
+      ],
+      "author": [
+        "Greg Zaal",
+        "Jenelle van Heerden"
+      ],
+      "source": "https://polyhaven.com/a/cobblestone_street_night",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/cobblestone_street_night/jpg_plain/DSC02655.jpg",
+      "original_sha256": "64191ba9ce6cf42627262d44a0ad63f83e8a8c23d7468cef8963c8f822f531a8",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH14",
+      "title": "废墟阴影",
+      "axes": [
+        "surface",
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "石构",
+        "遗迹",
+        "柱基",
+        "山地"
+      ],
+      "observe": "比较近景断面、石柱底脚与远处向阳山坡，检查支承和明暗边界。",
+      "file": "PH14.jpg",
+      "sha256": "b231f0864e5d95c85e712c577a52e3f703b63c4e81b06b1903c59cfffa8fdf25",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        22,
+        60,
+        229
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/roofless_ruins",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/roofless_ruins/jpg_plain/IMG_0482.jpg",
+      "original_sha256": "42f5135083c543d784c4c8c30735a01e24554484eff7c6f8e788cdbf00481042",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH15",
+      "title": "庭院石径",
+      "axes": [
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "园林",
+        "铺装",
+        "建筑",
+        "砂石"
+      ],
+      "observe": "看板材缝隙、碎石与柱基的接触带，判断直线和重复节距。",
+      "file": "PH15.jpg",
+      "sha256": "bd1746d11ec247ed7b57208451a400da2e079f24953d159daf3ee8c2313aa3c5",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        21,
+        79,
+        148
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/residential_garden",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/residential_garden/jpg_plain/IMG_0608.jpg",
+      "original_sha256": "4782d44181e37074ebcdedf6171c9f94b7bb5ff261f12f11db4ea8be8f3a1fd1",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH16",
+      "title": "海湾与远城",
+      "axes": [
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "高视点",
+        "远山",
+        "城市",
+        "海湾"
+      ],
+      "observe": "比较近岩、中景建筑与远山的反差变化，分开看薄霾和失焦。",
+      "file": "PH16.jpg",
+      "sha256": "16b908718bad7529b959d1286d31830cd52240a457317a13e66eea06a40304aa",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        21,
+        128,
+        197
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/table_mountain_1",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/table_mountain_1/jpg_plain/IMG_0944.jpg",
+      "original_sha256": "542de8c1a9322edd361e812d03ceca1f8eb1773ddc99e1fc9e2da182922a8f79",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH17",
+      "title": "清晨粉墙",
+      "axes": [
+        "surface",
+        "light"
+      ],
+      "tags": [
+        "古城",
+        "立面",
+        "粉墙",
+        "磨损"
+      ],
+      "observe": "看雨痕和水管附近的变色、门窗凹深与铺地尺度。",
+      "file": "PH17.jpg",
+      "sha256": "7d1dcba9f11893594989af881a64d1dbf3dd9da850994b62ffcd9249d57298c2",
+      "size": [
+        1280,
+        854
+      ],
+      "luma8": [
+        50,
+        151,
+        192
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/venice_dawn_1",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/venice_dawn_1/jpg_plain/DSC07137.jpg",
+      "original_sha256": "b29bc66c1c7a925ba757b776903b77046093a830e09eb34cadec556d6d077aae",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH18",
+      "title": "天窗车库",
+      "axes": [
+        "light",
+        "depth"
+      ],
+      "tags": [
+        "室内",
+        "工业",
+        "停车场",
+        "天窗"
+      ],
+      "observe": "对照天窗、地面光池和暗处柱列的亮度关系，检查白线的透视。",
+      "file": "PH18.jpg",
+      "sha256": "fe5d7820a1377ff13b43673677fd51ef14dceb52b8430afe4eb2296559112b14",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        3,
+        25,
+        121
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/skylit_garage",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/skylit_garage/jpg_plain/IMG_0582.jpg",
+      "original_sha256": "156c656be997ecd68c7e5ba67218b22f845eb79765050d1728591b37e5c134de",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH19",
+      "title": "隧道釉面",
+      "axes": [
+        "surface",
+        "light"
+      ],
+      "tags": [
+        "马赛克",
+        "釉面",
+        "夜景",
+        "瓷片"
+      ],
+      "observe": "比较小块釉面对长灯的反射方向和断续，注意暗色勾缝。",
+      "file": "PH19.jpg",
+      "sha256": "e8c76cd9522ab0d192528ea999cb9e9c7f06c42959dcde1e28d61717a2b36f4b",
+      "size": [
+        1280,
+        854
+      ],
+      "luma8": [
+        4,
+        26,
+        192
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/mosaic_tunnel",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/mosaic_tunnel/jpg_plain/DSC07493.jpg",
+      "original_sha256": "8eb3f3d677036aee91df494e27e3f86d1760c229284be6cde40e2cedef689534",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH20",
+      "title": "海岸碎浪",
+      "axes": [
+        "surface",
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "海面",
+        "岩石",
+        "岸线",
+        "天光"
+      ],
+      "observe": "观察水线附近的反射破碎、岩石湿边及远处浪峰尺度。",
+      "file": "PH20.jpg",
+      "sha256": "b2954df2738270d913173bf1f0322c647c791a192c84bb9b523d8792cf35d167",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        46,
+        148,
+        250
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/simons_town_rocks",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/simons_town_rocks/jpg_plain/IMG_0112.jpg",
+      "original_sha256": "89add2da9fcf51d556192db340b3174352e7bc690c4e3e9bb53cdb97af865cf2",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH21",
+      "title": "日式庭石",
+      "axes": [
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "园林",
+        "日式",
+        "石阶",
+        "竹篱"
+      ],
+      "observe": "核对竹篱转折、山石叠压与步道汇聚，检查石缝遮光。",
+      "file": "PH21.jpg",
+      "sha256": "51d4a20e25078cfdca5cb56f7bb10f28208227584c2166319980ee3d060d5f4e",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        50,
+        111,
+        239
+      ],
+      "author": [
+        "Greg Zaal"
+      ],
+      "source": "https://polyhaven.com/a/ninomaru_teien",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/ninomaru_teien_4k.hdr",
+      "original_sha256": "87ee3c894c753655d8b3a84cbfc596123c1a0e4cfa9256099ff0a886e3b102b0",
+      "method": {
+        "type": "panorama",
+        "yaw": 52.0,
+        "pitch": -10.0,
+        "ev": -0.05,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH22",
+      "title": "雾中松林",
+      "axes": [
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "林地",
+        "雾气",
+        "松林",
+        "阴天"
+      ],
+      "observe": "比较近树与远树的黑位和反差，雾的遮挡随距离改变。",
+      "file": "PH22.jpg",
+      "sha256": "92cbb675cdd22f43c2f7a283e61387be0652ee7a6898009a88699b2ef6c3eb4e",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        70,
+        115,
+        206
+      ],
+      "author": [
+        "Greg Zaal"
+      ],
+      "source": "https://polyhaven.com/a/misty_pines",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/misty_pines_4k.hdr",
+      "original_sha256": "54b38320e9302faaa68538ef77ee3b4896bf2f3fd29ecdb3707f15c278a70bd5",
+      "method": {
+        "type": "panorama",
+        "yaw": -151.0,
+        "pitch": -4.0,
+        "ev": 0.0,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH23",
+      "title": "泵站锈迹",
+      "axes": [
+        "surface",
+        "light"
+      ],
+      "tags": [
+        "金属",
+        "旧漆",
+        "氧化",
+        "户外"
+      ],
+      "observe": "核对锈迹起源、雨水向下流动和管道连接处的阴影。",
+      "file": "PH23.jpg",
+      "sha256": "13ef6320700dccde9984387965c72a6ad424f721199a5039290d7bad8b305bc7",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        63,
+        120,
+        168
+      ],
+      "author": [
+        "Sergej Majboroda"
+      ],
+      "source": "https://polyhaven.com/a/pump_station",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/pump_station_4k.hdr",
+      "original_sha256": "44af483147bff20d471567acf9c40bc7df190d94bf0a23f077154b06a850f2d6",
+      "method": {
+        "type": "panorama",
+        "yaw": -115.0,
+        "pitch": -4.0,
+        "ev": -0.2,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH24",
+      "title": "逆光竹径",
+      "axes": [
+        "light",
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "竹林",
+        "逆光",
+        "小径",
+        "落叶"
+      ],
+      "observe": "检查干叶受光、枝条细边和林径由暗入明的连续性。",
+      "file": "PH24.jpg",
+      "sha256": "d24d49b95a2c23ec4dfceef5e2876512d65e8be9d22dead35d6ea53b8a74b446",
+      "size": [
+        960,
+        600
+      ],
+      "luma8": [
+        66,
+        107,
+        190
+      ],
+      "author": [
+        "Dimitrios Savva",
+        "Jarod Guest"
+      ],
+      "source": "https://polyhaven.com/a/bamboo_tunnel",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/bamboo_tunnel_4k.hdr",
+      "original_sha256": "34266c2c5717f135069c999fe46f2163a5fa0a20e6d99bd7b039bc17cf3be194",
+      "method": {
+        "type": "panorama",
+        "yaw": 32.0,
+        "pitch": -6.0,
+        "ev": -0.4,
+        "hfov": 83
+      }
+    },
+    {
+      "id": "PH25",
+      "title": "雨夜灯影",
+      "axes": [
+        "light",
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "雨夜",
+        "湿地",
+        "街巷",
+        "路灯",
+        "反射"
+      ],
+      "observe": "对照地砖接缝打断灯影的方式，检查积水范围和干湿交界。",
+      "file": "PH25.jpg",
+      "sha256": "9a7a578b6b6a6be81677f0e51a5fcda5d36029db16928433deb5d3c4010a6caa",
+      "size": [
+        1280,
+        854
+      ],
+      "luma8": [
+        4,
+        25,
+        127
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/vignaioli_night",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/vignaioli_night/jpg_plain/DSC07548.jpg",
+      "original_sha256": "a43d2e50c735582047b01a9d1ee1becccbba48c0c0500555fdafe52607a25c47",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH26",
+      "title": "海蚀残骸",
+      "axes": [
+        "surface",
+        "depth"
+      ],
+      "tags": [
+        "残骸",
+        "金属",
+        "海岸",
+        "岩礁"
+      ],
+      "observe": "看锈蚀穿孔与断面厚度、海浪和岩层交界，留意逆光轮廓。",
+      "file": "PH26.jpg",
+      "sha256": "95d681f54ea57a79685e4c611a325a0ed6b485546a5efa4fc053e45d0c33c4b0",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        45,
+        224,
+        245
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/tucker_wreck",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/tucker_wreck/jpg_plain/IMG_0408.jpg",
+      "original_sha256": "3cfdafdfdf87ee359191407f49fc59c018ded84dbf00a1b11e4cb060fa1c7c10",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH27",
+      "title": "远山云隙",
+      "axes": [
+        "depth",
+        "light"
+      ],
+      "tags": [
+        "远景",
+        "山脉",
+        "城市",
+        "云层"
+      ],
+      "observe": "比较云下山体、城市与前景的反差差异，检查天空留白。",
+      "file": "PH27.jpg",
+      "sha256": "54ad1cf0afc7ce8174b59eeb9294ec21d0fd41d41b36f062d01d445a3d26d3b9",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        56,
+        198,
+        231
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/rhodes_memorial",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/rhodes_memorial/jpg_plain/IMG_0869.jpg",
+      "original_sha256": "5b1814d0d4d2982e45f780f0bf5bf8b11ce5835820ae8d7190c1dfd66177a070",
+      "method": {
+        "type": "backplate"
+      }
+    },
+    {
+      "id": "PH28",
+      "title": "海雾街角",
+      "axes": [
+        "depth",
+        "light",
+        "surface"
+      ],
+      "tags": [
+        "低云",
+        "阴天",
+        "城镇",
+        "沥青"
+      ],
+      "observe": "对照低云吞没远坡的高度、近处路沿的接触和灰天投影。",
+      "file": "PH28.jpg",
+      "sha256": "a10d2de1a99650d01fcd3ec0e8e380930dfecd97c0cbaf46c036cca62ee70259",
+      "size": [
+        1280,
+        853
+      ],
+      "luma8": [
+        79,
+        122,
+        227
+      ],
+      "author": [
+        "Greg Zaal",
+        "Rico Cilliers"
+      ],
+      "source": "https://polyhaven.com/a/beach_parking",
+      "license": "CC0-1.0",
+      "original": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Backplates/beach_parking/jpg_plain/IMG_0069.jpg",
+      "original_sha256": "4e97699a11bf18fb6169dd108f8fa82f7412dcf94d12b4f2844fd39b3663a5c9",
+      "method": {
+        "type": "backplate"
+      }
+    }
+  ]
+}
+</script><script>
+const $=x=>document.getElementById(x),all=JSON.parse($('db').textContent).photos;
+const make=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
+const axis={all:'全部',light:'光照',surface:'材质',depth:'空间'};let chosen='all';
+for(const [id,label] of Object.entries(axis)){const b=make('button',label);b.dataset.id=id;b.onclick=()=>{chosen=id;paint()};$('facet').append(b)}
+function paint(){
+ for(const b of $('facet').children)b.setAttribute('aria-pressed',String(b.dataset.id===chosen));
+ const query=$('query').value.trim().toLowerCase().split(/\s+/),kind=$('kind').value;
+ const rows=all.filter(v=>(chosen==='all'||v.axes.includes(chosen))&&(!kind||v.method.type===kind)&&query.every(q=>[v.id,v.title,v.observe,v.tags.join(' '),v.source].join(' ').toLowerCase().includes(q)));
+ $('count').textContent=rows.length+' / '+all.length+' 张';const box=$('cards');box.replaceChildren();
+ if(!rows.length)box.append(make('p','暂无匹配的实拍，请更换关键词或补充同条件的现场参考。','muted'));
+ for(const v of rows){
+ const card=make('article'),pic=make('button','','pic'),img=make('img');img.alt=v.title;img.src=v.file;img.loading='lazy';pic.append(img);
+ pic.onclick=()=>{$('full').src=v.file;$('full').alt=v.title;$('title').textContent=v.id+'　'+v.title;$('cue').textContent=v.observe;$('large').showModal()};
+ const body=make('div','','body'),top=make('div','','row'),bottom=make('div','','row'),a=make('a','来源 ↗');
+ a.href=v.source;a.target='_blank';a.rel='noreferrer';top.append(make('span',v.id+'　'+(v.method.type==='panorama'?'全景取景':'单幅照片'),'tag'),make('small',v.axes.map(k=>axis[k]).join(' / ')));
+ bottom.append(make('small',v.author.join(' · ')),a);
+ body.append(top,make('h2',v.title),make('p',v.observe),make('small',v.size.join(' × ')+'　·　P05 / P50 / P95　'+v.luma8.join(' / ')),bottom);
+ card.append(pic,body);box.append(card);
+ }}
+$('kind').onchange=paint;$('query').oninput=paint;$('close').onclick=()=>$('large').close();paint();
+</script></body></html>

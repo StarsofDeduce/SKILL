@@ -1,0 +1,66 @@
+{
+  "camera_lock": "",
+  "iteration": "",
+  "assets_csv": "assets.csv",
+  "gates": {
+    "brief_matched": false,
+    "no_people": false,
+    "all_assets_reviewed": false,
+    "physical_pass": false,
+    "repeatable": false,
+    "native_crop_reviewed": false,
+    "clean_plate": false,
+    "rights_checked": false
+  },
+  "views": {
+    "whole": "",
+    "hero": "",
+    "ground": "",
+    "background": "",
+    "before": "",
+    "after": ""
+  },
+  "scores": {
+    "camera": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "composition": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "construction": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "materials": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "contact": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "lighting": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "air": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    },
+    "output": {
+      "rating": null,
+      "view": "",
+      "reason": ""
+    }
+  },
+  "render_sha256": ""
+}

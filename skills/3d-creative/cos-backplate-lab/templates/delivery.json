@@ -1,0 +1,116 @@
+{
+  "schema": "cos-delivery-1",
+  "name": "",
+  "edition": "",
+  "shot": "",
+  "engine": "Blender Cycles",
+  "scope": "scene",
+  "target": 9,
+  "subtitle": "",
+  "caption": "",
+  "composition": "",
+  "composite": "",
+  "limits": "",
+  "files": {
+    "project": "",
+    "final": "",
+    "preview": "",
+    "clean": "",
+    "clean_preview": "",
+    "before": "",
+    "clay": "",
+    "left": "",
+    "right": "",
+    "psd": "",
+    "psd_info": "",
+    "exr": "",
+    "guide": "",
+    "review": "",
+    "clean_review": "",
+    "gpu": "",
+    "clean_gpu": "",
+    "detail": ""
+  },
+  "views": {
+    "clean": "",
+    "before": "",
+    "clay": "",
+    "left_cm": null,
+    "right_cm": null,
+    "parallax": ""
+  },
+  "station": {
+    "camera": "",
+    "frame": 1,
+    "rows": [
+      {
+        "depth_cm": 0,
+        "source": ""
+      }
+    ],
+    "side_cm": null,
+    "height_cm": 170,
+    "range_cm": [
+      150,
+      210
+    ],
+    "radius_cm": 20,
+    "span_m": 2,
+    "span_at_m": 1.25,
+    "note": "",
+    "risks": []
+  },
+  "lights": {
+    "note": "",
+    "target_m": 1.5,
+    "studio_m": 2,
+    "proof": "",
+    "items": [
+      {
+        "title": "",
+        "role": "key",
+        "xyz_m": [],
+        "size_m": [],
+        "shape": "",
+        "probe": "",
+        "tap": "left"
+      }
+    ]
+  },
+  "masks": [
+    {
+      "name": "",
+      "file": "",
+      "preview": ""
+    }
+  ],
+  "details": [
+    {
+      "name": "",
+      "file": "",
+      "rect": []
+    }
+  ],
+  "revision": {
+    "before": "",
+    "after": "",
+    "note": ""
+  },
+  "structure": [
+    {
+      "name": "",
+      "file": ""
+    }
+  ],
+  "ue": {
+    "requested": false,
+    "manifest": "",
+    "review": "",
+    "observation": ""
+  },
+  "excluded": {},
+  "zoom": {
+    "before": "",
+    "caption": ""
+  }
+}

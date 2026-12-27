@@ -1,0 +1,29 @@
+{
+  "frame": 1,
+  "points": [
+    {
+      "object": "石台",
+      "ue_label": "Terrace",
+      "px": [
+        1827.5,
+        1964.5
+      ]
+    },
+    {
+      "object": "山门",
+      "ue_label": "Gate",
+      "px": [
+        860.5,
+        961.5
+      ]
+    },
+    {
+      "object": "山峰",
+      "ue_label": "Ridge",
+      "px": [
+        2381.5,
+        439.5
+      ]
+    }
+  ]
+}

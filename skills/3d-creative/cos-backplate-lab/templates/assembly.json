@@ -1,0 +1,93 @@
+{
+  "schema": "cos-assembly-1",
+  "checks": [
+    {
+      "id": "lamp-foot",
+      "kind": "mount",
+      "a": {
+        "object": "Wall lamp contact",
+        "axis": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "b": {
+        "object": "Bracket seat",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "radial_mm": 0.6,
+      "axial_mm": [
+        -0.1,
+        0.5
+      ],
+      "tilt_deg": 0.5
+    },
+    {
+      "id": "rod",
+      "kind": "drive",
+      "a": {
+        "object": "Pin center",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "b": {
+        "object": "Bearing center",
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "radial_mm": 0.2,
+      "axial_mm": [
+        -6,
+        6
+      ],
+      "tilt_deg": 0.3
+    },
+    {
+      "id": "cover",
+      "kind": "shell",
+      "object": "Housing",
+      "closed": true
+    },
+    {
+      "id": "wall-rhythm",
+      "kind": "row",
+      "object": "Arcade",
+      "count": 9,
+      "start_mm": 0,
+      "step_mm": 500,
+      "width_mm": 120,
+      "tolerance_mm": 0.2,
+      "margin_mm": 20,
+      "keepout_mm": [
+        [
+          1390,
+          2610
+        ]
+      ]
+    },
+    {
+      "id": "curtain",
+      "kind": "cloth",
+      "object": "Curtain",
+      "pin_group": "Rail",
+      "collider": "Window ledge",
+      "pin_mm": 1,
+      "sink_mm": 0.5,
+      "drop_mm": [
+        850,
+        1250
+      ]
+    }
+  ]
+}

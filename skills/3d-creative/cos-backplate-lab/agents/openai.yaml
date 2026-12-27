@@ -1,0 +1,4 @@
+interface:
+  display_name: "一图造境 · COS Backplate Lab"
+  short_description: "为 COS 摄影搭建三维空景，独立盲审对照实拍，交付 300 PPI 分层与审片页"
+  default_prompt: "请用 $cos-backplate-lab 根据参考图搭建无人空景，预留人物站位，安排独立 Agent 参考实拍盲审，验收通过后交付 300 PPI 成片、分层 PSD 和 16 格审片页。"

@@ -1,0 +1,17 @@
+{
+  "queue": "/Game/Camera/MQ_Stills",
+  "job": "Day",
+  "level": "/Game/Set/LV_Day",
+  "sequence": "/Game/Camera/SQ_Day",
+  "render": "Auto",
+  "take": "Take01",
+  "size": [
+    3840,
+    2160
+  ],
+  "min_samples": 1,
+  "deferred_job": "",
+  "detail": "regions",
+  "blender_scene": "set.blend",
+  "blender_frame": 1
+}

@@ -1,0 +1,7 @@
+{
+  "level": "/Game/Temple/LV_Forest",
+  "camera_label": "CAM | Forest",
+  "max_world_mm": 1,
+  "max_independent_mm": 5,
+  "max_projection_px": 0.05
+}

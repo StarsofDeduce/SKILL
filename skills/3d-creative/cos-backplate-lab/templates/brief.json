@@ -1,0 +1,24 @@
+{
+ "resolution": [
+  7000,
+  3000
+ ],
+ "sensor_width_mm": 36,
+ "focal_mm": [
+  25,
+  35,
+  50
+ ],
+ "framing": {
+  "span_m": 1.8,
+  "image_fraction_x": 0.36
+ },
+ "surfaces": [
+  {
+   "id": "timber",
+   "span_px": 2600,
+   "uv_repeats": 0.25,
+   "map_side": 16384
+  }
+ ]
+}

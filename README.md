@@ -16,8 +16,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Skills-25-2563eb?style=flat-square" alt="Skills: 25" />
-  <img src="https://img.shields.io/badge/Categories-7-10b981?style=flat-square" alt="Categories: 7" />
+  <img src="https://img.shields.io/badge/Skills-26-2563eb?style=flat-square" alt="Skills: 26" />
+  <img src="https://img.shields.io/badge/Categories-8-10b981?style=flat-square" alt="Categories: 8" />
   <img src="https://img.shields.io/badge/Clients-Antigravity%20%7C%20Claude%20%7C%20Codex-8b5cf6?style=flat-square" alt="Clients" />
   <img src="https://img.shields.io/badge/Docs-%E4%B8%AD%E6%96%87%20%2F%20English-f59e0b?style=flat-square" alt="Bilingual Docs" />
 </p>
@@ -28,7 +28,7 @@
 
 ## 📖 简介
 
-本仓库收录并整理了我日常在 **Antigravity / T3 Code、AGY CLI、Claude Code、Codex CLI 与 `.agents`** 中高频使用的 **25 个全局 Skill**，按照实际使用场景划分为 **7 大功能域**，方便跨设备同步、快速检索与按需复用。
+本仓库收录并整理了我日常在 **Antigravity / T3 Code、AGY CLI、Claude Code、Codex CLI 与 `.agents`** 中高频使用的 **26 个全局 Skill**，按照实际使用场景划分为 **8 大功能域**，方便跨设备同步、快速检索与按需复用。
 
 > 💡 说明：本仓库仅收录实际使用中的第三方与自研 Skill，不包含宿主工具自带的内置 Skill，也已清理嵌套 `.git` 与超大宣传视频素材以保持仓库轻量。
 
@@ -45,6 +45,7 @@
 | 🛡️ **安全研究与代码审计** | [`skills/security-audit/`](skills/security-audit/) | 1 | SRC 漏洞挖掘与大型开源项目白盒 0day 源码审计 |
 | 🤖 **桌面与系统自动化** | [`skills/automation/`](skills/automation/) | 1 | 基于 Enhanced Windows-MCP 的零锁死 Windows 桌面自动化 |
 | ⚙️ **系统管理与上下文流转** | [`skills/system-workflow/`](skills/system-workflow/) | 4 | 上下文压缩锚点保护、跨会话交接文档、0-Token 本地 Skill 看板、工作区产物标记清理 |
+| 🎬 **3D 建模与创意制作** | [`skills/3d-creative/`](skills/3d-creative/) | 1 | 真人 COS 摄影三维空景搭建、硬件光追与 16 区实渲精修、300 PPI 分层与离线审片页交付 |
 
 ---
 
@@ -122,6 +123,14 @@
 
 ---
 
+## 🎬 3D 建模与创意制作 · `3d-creative`
+
+| Skill | 文档入口 | 核心用途与适用场景 |
+| :--- | :--- | :--- |
+| **cos-backplate-lab** | [`SKILL.md`](skills/3d-creative/cos-backplate-lab/SKILL.md) | 一图造境 · COS Backplate Lab：为真人 COS 摄影制作可合成 Blender 三维空景，支持独立盲审、16 区实渲、300 PPI 分层/PSD/EXR、离线交互审片页与可选 UE5 复拍（上游：`1350480356-ops/cosplay-BLender-UE5-Skill`） |
+
+---
+
 ## 📂 目录结构
 
 ```text
@@ -157,11 +166,13 @@ SKILL/
     │   └── clown-src/
     ├── automation/                        # 🤖 桌面与系统自动化 (1)
     │   └── windows-computer-use/
-    └── system-workflow/                   # ⚙️ 系统管理与上下文流转 (4)
-        ├── context-anchor/
-        ├── handoff/
-        ├── mark/
-        └── skill-catalog/
+    ├── system-workflow/                   # ⚙️ 系统管理与上下文流转 (4)
+    │   ├── context-anchor/
+    │   ├── handoff/
+    │   ├── mark/
+    │   └── skill-catalog/
+    └── 3d-creative/                       # 🎬 3D 建模与创意制作 (1)
+        └── cos-backplate-lab/
 ```
 
 ---
@@ -180,7 +191,7 @@ node scripts/install.mjs --list
 # 安装指定 Skill 到多个客户端
 node scripts/install.mjs mem skill-catalog handoff --target antigravity,claude,codex,agents
 
-# 一键安装全部 25 个 Skill 到 .agents 目录
+# 一键安装全部 26 个 Skill 到 .agents 目录
 node scripts/install.mjs --all --target agents
 ```
 
@@ -220,7 +231,7 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 
 ## Overview
 
-**SKILL** is a curated, functionally categorized collection of **25 active AI Agent Skills** used across **Antigravity / T3 Code, AGY CLI, Claude Code, Codex CLI, and `.agents`**. Each skill is self-contained inside `skills/<category>/<skill-name>/` with its own `SKILL.md` and supporting assets.
+**SKILL** is a curated, functionally categorized collection of **26 active AI Agent Skills** used across **Antigravity / T3 Code, AGY CLI, Claude Code, Codex CLI, and `.agents`**. Each skill is self-contained inside `skills/<category>/<skill-name>/` with its own `SKILL.md` and supporting assets.
 
 ### Category Overview
 
@@ -233,6 +244,7 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 | 🛡️ **Security & Code Audit** | [`skills/security-audit/`](skills/security-audit/) | 1 | SRC vulnerability research & white-box 0day source auditing |
 | 🤖 **Desktop Automation** | [`skills/automation/`](skills/automation/) | 1 | Zero-lockout Windows GUI automation via Enhanced Windows-MCP v3.1 |
 | ⚙️ **System & Workflow** | [`skills/system-workflow/`](skills/system-workflow/) | 4 | Context compression anchoring, cross-session handoff, 0-token local skill catalog, workspace artifact tracking & cleanup |
+| 🎬 **3D & Creative Production** | [`skills/3d-creative/`](skills/3d-creative/) | 1 | Blender/UE5 COS photography backplate scenes, ray-tracing, 16-region review, 300 PPI layered delivery & offline review page |
 
 ---
 
@@ -277,6 +289,9 @@ cp -r skills/research-memory/mem ~/.claude/skills/mem
 - **[`mark`](skills/system-workflow/mark/SKILL.md)** — Ultra-lightweight `MARK.md` workspace tracker & cleaner (`/mark`, `/mark clear`): balances collapsed generated folders with inverted user whitelisting to save tokens and memory, listing candidates for confirmation when no `MARK.md` exists yet.
 - **[`skill-catalog`](skills/system-workflow/skill-catalog/SKILL.md)** — Zero-token local skill scanner and manager with instant CLI search (`sk`) and a local Web dashboard (`127.0.0.1:47891`).
 
+#### 🎬 3D & Creative Production (`skills/3d-creative/`)
+- **[`cos-backplate-lab`](skills/3d-creative/cos-backplate-lab/SKILL.md)** — COS Backplate Lab: builds editable Blender 3D backplate scenes for real-person cosplay photography with independent blind review, 16-region renders, 300 PPI layered PNG/PSD/EXR delivery, offline interactive review pages, and optional UE5 recasting (upstream: `1350480356-ops/cosplay-BLender-UE5-Skill`).
+
 ---
 
 ### Quick Install
@@ -291,7 +306,7 @@ node scripts/install.mjs --list
 # Install specific skills to one or more targets
 node scripts/install.mjs mem skill-catalog handoff --target antigravity,claude,codex,agents
 
-# Install all 25 skills to ~/.agents/skills
+# Install all 26 skills to ~/.agents/skills
 node scripts/install.mjs --all --target agents
 ```
 

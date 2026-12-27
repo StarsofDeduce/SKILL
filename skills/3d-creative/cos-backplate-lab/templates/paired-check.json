@@ -1,0 +1,103 @@
+{
+  "project_blender": "blender/Scene.blend",
+  "project_ue": "Unreal/Set.uproject",
+  "render_blender": "proof/Blender.png",
+  "render_ue": "proof/Unreal.png",
+  "master_ue": "proof/Unreal.exr",
+  "level": "Unreal/Content/Set/LV_Day.umap",
+  "sequence": "Unreal/Content/Camera/SQ_Day.uasset",
+  "log_ue": "proof/MRQ.log",
+  "size": [
+    3840,
+    2160
+  ],
+  "markers": [
+    "PAIR START Take01 PathTracer 3840x2160",
+    "/Game/Set/LV_Day.LV_Day",
+    "/Game/Camera/SQ_Day.SQ_Day",
+    "MoviePipelineDeferredPass_PathTracer",
+    "PAIR QUEUE END True"
+  ],
+  "landmarks_m": [
+    [
+      3.0,
+      -0.5,
+      1.0
+    ],
+    [
+      6.0,
+      0.12,
+      0.12
+    ],
+    [
+      20.0,
+      3.0,
+      5.0
+    ],
+    [
+      110.0,
+      4.0,
+      18.0
+    ]
+  ],
+  "cameras": [
+    {
+      "position_m": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size": [
+        3840,
+        2160
+      ],
+      "focal_mm": 35.0,
+      "sensor_mm": 36.0
+    },
+    {
+      "position_m": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "right": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "forward": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "up": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "size": [
+        3840,
+        2160
+      ],
+      "focal_mm": 35.0,
+      "sensor_mm": 36.0
+    }
+  ],
+  "max_error_px": 0.5,
+  "notice": "Schema illustration only. Replace both camera objects, points, file paths, dimensions, completion markers and tolerance with actual readbacks."
+}

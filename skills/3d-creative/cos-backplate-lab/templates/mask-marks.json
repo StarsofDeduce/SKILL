@@ -1,0 +1,70 @@
+{
+  "size": [
+    1200,
+    800
+  ],
+  "threshold": 0.25,
+  "probe_thresholds": [
+    0.15,
+    0.5
+  ],
+  "marks": [
+    {
+      "name": "主楼檐尖",
+      "role": "fit",
+      "mask": "masks/roof.png",
+      "roi": [
+        250,
+        90,
+        935,
+        420
+      ],
+      "method": "top",
+      "band_px": 3,
+      "components": "largest",
+      "border": "warn",
+      "reference": [
+        600,
+        130
+      ]
+    },
+    {
+      "name": "石灯透光口中心",
+      "role": "fit",
+      "mask": "masks/lamp.png",
+      "roi": [
+        35,
+        170,
+        228,
+        649
+      ],
+      "method": "centroid",
+      "components": "largest",
+      "border": "warn",
+      "reference": [
+        129,
+        395
+      ]
+    },
+    {
+      "name": "地面徽纹下缘",
+      "role": "check",
+      "mask": "masks/inlay.png",
+      "roi": [
+        360,
+        495,
+        849,
+        798
+      ],
+      "method": "bottom",
+      "band_px": 4,
+      "border": "drop",
+      "components": "all",
+      "reference": [
+        602,
+        735
+      ],
+      "reference_span_x": 293
+    }
+  ]
+}
